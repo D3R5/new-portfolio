@@ -28,7 +28,7 @@ const translations: Translations = {
   "nav.cv": { en: "Download CV", es: "Descargar CV" },
 
   // Hero
-  "hero.greeting": { en: "Hello Wolrd, I'm", es: "Hola Mundo, soy" },
+  "hero.greeting": { en: "Hello World, I'm", es: "Hola Mundo, soy" },
   "hero.name": { en: "Diego Rivera Spröhnle", es: "Diego Rivera Spröhnle" },
   "hero.title": {
     en: "Full Stack Developer • Shopify Developer",
